@@ -45,3 +45,43 @@ Respuesta:
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
 Respuesta:
+
+1. JavaScript (JS) es un lenguaje de programación ligero, interpretado y orientado a objetos, fundamental para crear sitios web interactivos y dinámicos. Junto con HTML y CSS, es una de las tres tecnologías clave de la web, permitiendo animaciones, actualizaciones de contenido sin recargar la página y manejo de multimedia en el navegador del usuario.
+
+2. En esta clase Node.js, nor permita ader patrones condicionales a imformacion,como si es false la o informacion o verdadera, esto dependera de lo que qeramos obtener.
+
+3. Nos permite verificar si las varibles que colocamos las condicionbes se intalarton de manera correcta.
+
+4. una variablees una cajas en donde se almacena informacion que nosotros le proporcionamos, esta son las mas comunes Let y Const en la cual podemos poner com¿ndiciones al momento de cambiar nuestras respuestas.
+
+5. e utiliza para declarar variables cuyo valor no debe ser reasignado. Ofrece inmutabilidad en la referencia de la variable, tiene alcance de bloque (block scope) y mejora la legibilidad y seguridad del código, previniendo errores de sobrescritura accidental.
+
+6. se usa para declarar variables con alcance de bloque (block scope), lo que significa que la variable solo existe dentro del par de llaves {} donde fue definida. Es la forma preferida para crear variables cuyo valor cambiará (mutables) más adelante, evitando conflictos de nombres y comportamientos inesperados de var.
+
+7. es una estructura de control condicional fundamental que ejecuta un bloque de código solo si una condición específica es verdadera (true). Permite tomar decisiones lógicas en el flujo del programa, evaluando expresiones booleanas y ejecutando instrucciones alternativas con else si es falso.
+
+8. En Node.js, else significa “si no” y se usa junto con ifpara ejecutar un bloque de código cuando la condición anterior no se cumple. En JavaScript, que es el lenguaje que usa Node.js, if...elsepermite tomar decisiones: si algo es verdadero, haces una cosa; Si no, haces otra, eljemplos: const edad = 16;
+
+if (edad >= 18) {
+  console.log("Eres mayor de edad");
+} else {
+  console.log("Eres menor de edad");
+}
+
+9. por que nosotrs trabajams con base de datos, en la cual nos permite saber que informacion es real o false, por ejemplo podemos crar una pajina en donde don node.je podemos poner las cndiciones de la dead para ingrassar a una pajin (que dijiote la edad la persona que quiere entrar a dicha pajina wed sei es mayo a 18 años le permitimos el ongreso si no lo es le denegamos el axceso.
+
+10. yo lop relaciono CUN UNA PUBLICACION DE NOPTICIAS. ya que si yo creo un apajina que me diga la fecha exacta cundo se publico esa noticia y comparo la informacion que to alla encontrado de la publicacion en internet de pajinas no confiable, se si está es verdadera o falsa.					
+
+
+
+
+
+
+
+
+
+
+
+
+
+

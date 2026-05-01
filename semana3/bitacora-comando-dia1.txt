@@ -1,8 +1,8 @@
 Bitácora de comando – Semana 3 Día 1
 
 Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Fecha:01/05/2024
+Nombre de la rama: Saircassiani
 
 Comando nuevo del día:
 node archivo.js
@@ -10,41 +10,52 @@ node archivo.js
 Escribe los comandos que usaste durante la práctica.
 1. Comando usado para clonar el repositorio:
 
-Respuesta:
+Respuesta: git clonet
 
 2. Comando usado para entrar a la carpeta del proyecto:
 
-Respuesta:
+Respuesta: cd o puede ser - contrl + ñ (eso ví en el video)
 
 3. Comando usado para crear tu rama personal:
 
-Respuesta:
+Respuesta: git checkout -u
+
 
 4. Comando usado para verificar la rama:
 
-Respuesta:
+Respuesta: git branch.
 
 5. Comando usado para ejecutar algoritmo-verificacion.js:
 
-Respuesta:
+Respuesta: node y "el nombre del archivo"
 
 6. Comando usado para ejecutar decision-comunitaria.js:
 
-Respuesta:
+Respuesta: node "creo" "el nombre del archivo"
 
 7. Comando usado para revisar cambios en Git:
 
-Respuesta:
+Respuesta: git status.
 
 8. Comando usado para agregar cambios:
 
-Respuesta:
+Respuesta: git add .(con el espasio y un  punto al final)
 
 9. Comando usado para crear commit:
 
-Respuesta:
+Respuesta: git commit -b " "
 
 10. Comando usado para publicar la rama:
 
-Respuesta:
+Respuesta:git push -u y el nombre de la rama.
+
+1. 
+- git clone.
+- git branch.
+- git add.
+- git status.
+- git checkout -u.
+- git commit -m.
+- git push -u origin.
+
 
